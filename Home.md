@@ -1,0 +1,1 @@
+FreeCol is an open version of Colonization. It is a Civilization-like game in which the player has to conquer the new world.
